@@ -64,3 +64,26 @@ class Program
         Console.WriteLine($"Количество положительных чисел: {positiveCount}");
     }
 }
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int sum = 0;
+
+        Console.Write("Введите целое число (0 — завершить): ");
+        int number = int.Parse(Console.ReadLine() ?? "");
+
+        while (number != 0)
+        {
+            sum += number;
+
+            Console.Write("Введите следующее число (0 — завершить): ");
+            number = int.Parse(Console.ReadLine() ?? "");
+        }
+
+        Console.WriteLine($"Сумма введённых чисел: {sum}");
+    }
+}
